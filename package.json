@@ -1,6 +1,6 @@
 {
   "name": "raven-desktop",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "private": true,
   "description": "Desktop app (Mac and Windows) for Raven, the open-source team chat for Frappe and ERPNext",
   "author": "Syed Haseeb Ul Hussan <syedhaseeb16@gmail.com>",

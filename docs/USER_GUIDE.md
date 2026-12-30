@@ -2,15 +2,13 @@
 
 Raven Desktop is a desktop app for Mac and Windows for [Raven](https://github.com/The-Commit-Company/raven), the open-source team chat for Frappe and ERPNext. It works with any Raven workspace: you just need your organisation's workspace URL.
 
-**Current version: 0.7.0**
+**Current version: 0.8.0**
 
-> **What's new in 0.7.0**
-> - **Any Raven workspace:** set your organisation's workspace URL on the sign-in screen, or switch later from your profile menu.
-> - **Voice notes:** hold 🎤 in the message box to record, let go to send. Move away from the button before letting go to cancel.
-> - **Zoom photos:** in the full-size view, scroll or pinch to zoom, double-click to zoom in, and drag to move around. Or use the **− / + buttons**.
-> - **Muted chats stay quiet:** muted chats no longer ring, not even for @mentions (you still see the pop-up). You can turn this off in Preferences.
-> - **Ring again for unread messages:** Raven rings again every 30 seconds until you read a new message. Change the timing or turn it off in Preferences.
-> - **Works without internet at start-up:** if your laptop starts with no internet, Raven opens your last chats and recent messages instead of the login screen. It updates by itself when you're back online.
+> **What's new in 0.8.0**
+> - **Any Raven workspace:** set your organisation's workspace URL on the sign-in screen, or switch later from your profile menu (click your photo → **Change workspace URL…**).
+> - **Open source:** Raven Desktop is now open source under the MIT license: [github.com/syedhaseeb16/raven-desktop](https://github.com/syedhaseeb16/raven-desktop)
+>
+> **0.7.0:** Voice notes (hold 🎤 to record) · Zoom photos · Muted chats stay quiet · Ring again for unread messages · Works without internet at start-up
 >
 > **0.6.0:** ERP ticket cards in chat · Copy image · Copy text from an image
 

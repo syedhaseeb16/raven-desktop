@@ -2,7 +2,7 @@
 
 **A fast, native desktop app for [Raven](https://github.com/The-Commit-Company/raven), the open-source team chat for [Frappe](https://frappe.io) and [ERPNext](https://erpnext.com). A Slack-style chat client for Mac and Windows.**
 
-![Version](https://img.shields.io/badge/version-0.7.0-blue)
+![Version](https://img.shields.io/badge/version-0.8.0-blue)
 ![Platforms](https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Electron](https://img.shields.io/badge/Electron-React%20%2B%20TypeScript-47848f)
