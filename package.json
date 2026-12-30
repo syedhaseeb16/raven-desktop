@@ -1,0 +1,124 @@
+{
+  "name": "raven-desktop",
+  "version": "0.7.0",
+  "private": true,
+  "description": "Desktop app (Mac and Windows) for Raven, the open-source team chat for Frappe and ERPNext",
+  "author": "Syed Haseeb Ul Hussan <syedhaseeb16@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/syedhaseeb16/raven-desktop#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/syedhaseeb16/raven-desktop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/syedhaseeb16/raven-desktop/issues",
+    "email": "syedhaseeb16@gmail.com"
+  },
+  "keywords": [
+    "raven",
+    "raven-chat",
+    "frappe",
+    "erpnext",
+    "electron",
+    "react",
+    "typescript",
+    "desktop-app",
+    "team-chat",
+    "chat",
+    "messaging",
+    "slack-alternative",
+    "open-source",
+    "macos",
+    "windows"
+  ],
+  "main": "out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev --watch",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test 'src/**/*.test.ts'",
+    "dist": "rm -rf dist && electron-vite build && electron-builder --mac --win --publish never && rm -rf dist/mac dist/mac-arm64 dist/win-unpacked dist/*.blockmap dist/builder-*.yml dist/*.yaml dist/.icon-*",
+    "icons": "electron scripts/make-icons.cjs && electron scripts/make-icons.cjs --tray-only"
+  },
+  "devDependencies": {
+    "@emoji-mart/data": "^1.2.1",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "dompurify": "^3.5.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "emoji-mart": "^5.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.8.4",
+    "tesseract.js": "^7.0.0"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  },
+  "build": {
+    "appId": "pk.sarmaaya.raven-desktop",
+    "productName": "Raven",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**",
+      "resources/**",
+      "package.json"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "category": "public.app-category.business",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "Raven uses the microphone to record voice notes."
+      }
+    },
+    "dmg": {
+      "title": "Raven ${version}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false,
+      "artifactName": "Raven-Setup-${version}.${ext}",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico",
+      "installerHeaderIcon": "build/icon.ico",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Raven"
+    },
+    "copyright": "© 2026 Sarmaaya Digital. Developed by Syed Haseeb, powered by Sarmaaya Digital."
+  }
+}
